@@ -1,0 +1,71 @@
+{"level":"info","message":"✅ Connected to MongoDB Atlas","service":"organic-backend","timestamp":"2026-03-07 04:17:39"}
+{"level":"info","message":"🚀 Server running on port 3000","service":"organic-backend","timestamp":"2026-03-07 04:17:39"}
+{"level":"info","message":"📡 WebSocket server ready","service":"organic-backend","timestamp":"2026-03-07 04:17:39"}
+{"level":"info","message":"🔄 Received shutdown signal, closing connections...","service":"organic-backend","timestamp":"2026-03-07 04:18:39"}
+{"level":"info","message":"✅ Connected to SQLite database at: ./database.sqlite","service":"organic-backend","timestamp":"2026-03-07 04:21:33"}
+{"level":"info","message":"✅ SQLite tables created/verified","service":"organic-backend","timestamp":"2026-03-07 04:21:33"}
+{"level":"info","message":"🚀 Server running on port 3000","service":"organic-backend","timestamp":"2026-03-07 04:21:33"}
+{"level":"info","message":"📡 WebSocket server ready","service":"organic-backend","timestamp":"2026-03-07 04:21:33"}
+{"level":"info","message":"✅ Connected to SQLite database at: ./database.sqlite","service":"organic-backend","timestamp":"2026-03-07 04:56:36"}
+{"level":"info","message":"✅ SQLite tables created/verified","service":"organic-backend","timestamp":"2026-03-07 04:56:36"}
+{"level":"info","message":"🚀 Server running on port 3000","service":"organic-backend","timestamp":"2026-03-07 04:56:36"}
+{"level":"info","message":"📡 WebSocket server ready","service":"organic-backend","timestamp":"2026-03-07 04:56:36"}
+{"level":"info","message":"✅ Connected to SQLite database at: ./database.sqlite","service":"organic-backend","timestamp":"2026-03-07 05:47:29"}
+{"level":"info","message":"✅ SQLite tables created/verified","service":"organic-backend","timestamp":"2026-03-07 05:47:29"}
+{"level":"info","message":"🚀 Server running on port 3000","service":"organic-backend","timestamp":"2026-03-07 05:47:29"}
+{"level":"info","message":"📡 WebSocket server ready","service":"organic-backend","timestamp":"2026-03-07 05:47:29"}
+{"level":"info","message":"🔌 New client connected: wO9CLn2Tv5ZIIcqcAAAC","service":"organic-backend","timestamp":"2026-03-07 05:50:46"}
+{"level":"info","message":"🔌 New client connected: 8qXNtnraEdrxZFiGAAAE","service":"organic-backend","timestamp":"2026-03-07 05:50:47"}
+{"level":"info","message":"🔌 Client disconnected: wO9CLn2Tv5ZIIcqcAAAC","service":"organic-backend","timestamp":"2026-03-07 06:11:49"}
+{"level":"info","message":"🔌 Client disconnected: 8qXNtnraEdrxZFiGAAAE","service":"organic-backend","timestamp":"2026-03-07 06:36:05"}
+{"level":"info","message":"🔌 New client connected: 6YbGZudszvuvO8SXAAAG","service":"organic-backend","timestamp":"2026-03-07 06:36:05"}
+{"level":"info","message":"🔌 New client connected: 7WAHdfU0MQx5cpqvAAAI","service":"organic-backend","timestamp":"2026-03-07 06:36:08"}
+{"level":"info","message":"🔌 Client disconnected: 7WAHdfU0MQx5cpqvAAAI","service":"organic-backend","timestamp":"2026-03-07 06:38:38"}
+{"level":"info","message":"🔌 Client disconnected: 6YbGZudszvuvO8SXAAAG","service":"organic-backend","timestamp":"2026-03-07 06:38:38"}
+{"level":"info","message":"🔌 New client connected: Dcqq3fRDZmUoQfTbAAAN","service":"organic-backend","timestamp":"2026-03-07 06:42:10"}
+{"level":"info","message":"🔌 New client connected: PbOCPNAya6uX9F4oAAAP","service":"organic-backend","timestamp":"2026-03-07 06:42:10"}
+{"level":"info","message":"🔌 New client connected: vLCmS5ljL_VDm9TwAAAR","service":"organic-backend","timestamp":"2026-03-07 06:42:11"}
+{"level":"info","message":"🔌 Client disconnected: PbOCPNAya6uX9F4oAAAP","service":"organic-backend","timestamp":"2026-03-07 06:42:41"}
+{"level":"info","message":"🔌 Client disconnected: Dcqq3fRDZmUoQfTbAAAN","service":"organic-backend","timestamp":"2026-03-07 07:00:00"}
+{"level":"info","message":"🔌 New client connected: HO0PX9PXroK3E3psAAAT","service":"organic-backend","timestamp":"2026-03-07 07:00:14"}
+{"level":"info","message":"🔌 Client disconnected: HO0PX9PXroK3E3psAAAT","service":"organic-backend","timestamp":"2026-03-07 07:07:04"}
+{"level":"info","message":"🔌 Client disconnected: vLCmS5ljL_VDm9TwAAAR","service":"organic-backend","timestamp":"2026-03-07 07:13:18"}
+{"level":"info","message":"✅ Connected to SQLite database at: ./database.sqlite","service":"organic-backend","timestamp":"2026-03-07 07:20:31"}
+{"level":"info","message":"✅ SQLite tables created/verified","service":"organic-backend","timestamp":"2026-03-07 07:20:31"}
+{"level":"info","message":"🚀 Server running on port 3000","service":"organic-backend","timestamp":"2026-03-07 07:20:31"}
+{"level":"info","message":"📡 WebSocket server ready","service":"organic-backend","timestamp":"2026-03-07 07:20:31"}
+{"level":"info","message":"✅ Connected to SQLite database at: ./database.sqlite","service":"organic-backend","timestamp":"2026-03-07 07:43:17"}
+{"level":"info","message":"✅ SQLite tables created/verified","service":"organic-backend","timestamp":"2026-03-07 07:43:17"}
+{"level":"info","message":"🚀 Server running on port 3000","service":"organic-backend","timestamp":"2026-03-07 07:43:17"}
+{"level":"info","message":"📡 WebSocket server ready","service":"organic-backend","timestamp":"2026-03-07 07:43:17"}
+{"level":"info","message":"✅ Connected to SQLite database at: ./database.sqlite","service":"organic-backend","timestamp":"2026-03-07 07:44:48"}
+{"level":"info","message":"✅ SQLite tables created/verified","service":"organic-backend","timestamp":"2026-03-07 07:44:48"}
+{"level":"info","message":"🚀 Server running on port 3000","service":"organic-backend","timestamp":"2026-03-07 07:44:48"}
+{"level":"info","message":"📡 WebSocket server ready","service":"organic-backend","timestamp":"2026-03-07 07:44:48"}
+{"level":"info","message":"✅ Connected to SQLite database at: ./database.sqlite","service":"organic-backend","timestamp":"2026-03-07 07:47:49"}
+{"level":"info","message":"✅ SQLite tables created/verified","service":"organic-backend","timestamp":"2026-03-07 07:47:49"}
+{"level":"info","message":"🚀 Server running on port 3000","service":"organic-backend","timestamp":"2026-03-07 07:47:49"}
+{"level":"info","message":"📡 WebSocket server ready","service":"organic-backend","timestamp":"2026-03-07 07:47:49"}
+{"level":"info","message":"✅ Connected to SQLite database at: ./database.sqlite","service":"organic-backend","timestamp":"2026-03-07 07:54:23"}
+{"level":"info","message":"✅ SQLite tables created/verified","service":"organic-backend","timestamp":"2026-03-07 07:54:23"}
+{"level":"info","message":"🚀 Server running on port 3000","service":"organic-backend","timestamp":"2026-03-07 07:54:23"}
+{"level":"info","message":"📡 WebSocket server ready","service":"organic-backend","timestamp":"2026-03-07 07:54:23"}
+{"level":"info","message":"🔌 New client connected: 7X-kk1bq8X5PA66eAAAB","service":"organic-backend","timestamp":"2026-03-07 07:58:03"}
+{"level":"info","message":"🔌 Client disconnected: 7X-kk1bq8X5PA66eAAAB","service":"organic-backend","timestamp":"2026-03-07 08:08:41"}
+{"level":"info","message":"🔌 New client connected: QmsX7TskxTbMCRGcAAAD","service":"organic-backend","timestamp":"2026-03-07 08:14:46"}
+{"level":"info","message":"🔌 Client disconnected: QmsX7TskxTbMCRGcAAAD","service":"organic-backend","timestamp":"2026-03-07 08:14:53"}
+{"level":"info","message":"🔌 New client connected: F83JfPK6QaPP57RIAAAF","service":"organic-backend","timestamp":"2026-03-07 08:45:15"}
+{"level":"info","message":"🔌 Client disconnected: F83JfPK6QaPP57RIAAAF","service":"organic-backend","timestamp":"2026-03-07 08:45:17"}
+{"level":"info","message":"🔌 New client connected: dSsqMvKu35kI4ct5AAAH","service":"organic-backend","timestamp":"2026-03-07 09:15:50"}
+{"level":"info","message":"🔌 Client disconnected: dSsqMvKu35kI4ct5AAAH","service":"organic-backend","timestamp":"2026-03-07 09:33:29"}
+{"level":"info","message":"🔄 Received shutdown signal, closing connections...","service":"organic-backend","timestamp":"2026-03-07 09:48:29"}
+{"level":"info","message":"HTTP server closed","service":"organic-backend","timestamp":"2026-03-07 09:48:29"}
+{"level":"info","message":"SQLite connection closed","service":"organic-backend","timestamp":"2026-03-07 09:48:29"}
+{"level":"info","message":"✅ Connected to SQLite database at: ./database.sqlite","service":"organic-backend","timestamp":"2026-03-07 09:48:34"}
+{"level":"info","message":"✅ SQLite tables created/verified","service":"organic-backend","timestamp":"2026-03-07 09:48:34"}
+{"level":"info","message":"🚀 Server running on port 3000","service":"organic-backend","timestamp":"2026-03-07 09:48:34"}
+{"level":"info","message":"📡 WebSocket server ready","service":"organic-backend","timestamp":"2026-03-07 09:48:34"}
+{"level":"info","message":"✅ Connected to SQLite database at: ./database.sqlite","service":"organic-backend","timestamp":"2026-03-13 15:35:07"}
+{"level":"info","message":"✅ SQLite tables created/verified","service":"organic-backend","timestamp":"2026-03-13 15:35:07"}
+{"level":"info","message":"🚀 Server running on port 3000","service":"organic-backend","timestamp":"2026-03-13 15:35:07"}
+{"level":"info","message":"📡 WebSocket server ready","service":"organic-backend","timestamp":"2026-03-13 15:35:07"}

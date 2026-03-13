@@ -1,0 +1,80 @@
+{
+  "products": {
+    "Turmeric": {
+      "mean": [6.5, 280, 25.5],
+      "std": [0.4, 25, 2.0],
+      "optimalRanges": {
+        "pH": [5.5, 7.5],
+        "tds": [200, 350],
+        "temperature": [20, 30]
+      },
+      "qualityThresholds": {
+        "Premium": 90,
+        "Standard": 70,
+        "Low": 50
+      }
+    },
+    "Cumin": {
+      "mean": [6.2, 320, 24.8],
+      "std": [0.3, 30, 1.8],
+      "optimalRanges": {
+        "pH": [5.0, 7.0],
+        "tds": [250, 400],
+        "temperature": [20, 28]
+      },
+      "qualityThresholds": {
+        "Premium": 88,
+        "Standard": 68,
+        "Low": 48
+      }
+    },
+    "Coriander": {
+      "mean": [6.8, 220, 23.5],
+      "std": [0.35, 20, 1.5],
+      "optimalRanges": {
+        "pH": [6.0, 8.0],
+        "tds": [150, 300],
+        "temperature": [18, 26]
+      },
+      "qualityThresholds": {
+        "Premium": 85,
+        "Standard": 65,
+        "Low": 45
+      }
+    },
+    "Milk": {
+      "mean": [6.7, 380, 4.5],
+      "std": [0.2, 30, 1.0],
+      "optimalRanges": {
+        "pH": [6.4, 7.0],
+        "tds": [300, 450],
+        "temperature": [2, 8]
+      },
+      "qualityThresholds": {
+        "Premium": 92,
+        "Standard": 75,
+        "Low": 55
+      }
+    },
+    "Honey": {
+      "mean": [4.2, 520, 25.0],
+      "std": [0.5, 40, 2.5],
+      "optimalRanges": {
+        "pH": [3.5, 5.0],
+        "tds": [450, 600],
+        "temperature": [20, 30]
+      },
+      "qualityThresholds": {
+        "Premium": 88,
+        "Standard": 68,
+        "Low": 48
+      }
+    }
+  },
+  "safetyLimits": {
+    "maxTDS": 1000,
+    "minPH": 2,
+    "maxPH": 12,
+    "warningThreshold": 0.8
+  }
+}
